@@ -1,5 +1,7 @@
-import tensorflow as tf
+import importlib
 from pathlib import Path
+
+tf = importlib.import_module("tensorflow")
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 MODEL_DIR = PROJECT_ROOT / "models"

@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.vscode/
+.idea/
+
+captures/*.jpg
+logs/events.csv
+

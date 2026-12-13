@@ -37,6 +37,8 @@ DriverDrowsiness/
 ├── models/
 │   ├── drowsiness_lstm_model.keras       # Trained sequential LSTM model
 │   └── mobilenet_feature_extractor.keras  # MobileNet feature extraction model
+│   ├── drowsiness_saved/                  # TensorFlow-compatible exported LSTM model
+│   └── mobilenet_saved/                   # TensorFlow-compatible exported CNN model
 ├── sounds/
 │   └── alarms.wav             # Pulse audio alarm file
 └── utils/
@@ -57,15 +59,15 @@ DriverDrowsiness/
 
 ### 1. Environment Setup
 
-It is highly recommended to run this project inside a virtual environment.
+It is highly recommended to run this project inside a virtual environment using Python 3.11.
 
 ```bash
 # Create a virtual environment
-py -3.11 -m venv venv311
+py -3.11 -m venv venv
 
 # Activate the virtual environment
 # On Windows (PowerShell):
-.\venv311\Scripts\Activate.ps1
+.\venv\Scripts\Activate.ps1
 # On Linux/macOS:
 source venv/bin/activate
 

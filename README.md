@@ -29,7 +29,7 @@ An advanced, real-time driver drowsiness detection application that uses compute
 ```
 DriverDrowsiness/
 ├── main.py                    # Main application entry point
-├── test.py                    # Script to verify model loading and environments
+├── test.py                    # Script to verify model loading and inference
 ├── requirements.txt           # Project dependencies
 ├── app/
 │   ├── mediapipe_detector.py  # MediaPipe FaceMesh process wrapper

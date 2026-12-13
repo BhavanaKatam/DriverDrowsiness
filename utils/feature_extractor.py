@@ -1,4 +1,3 @@
-import utils.keras_patch
 import tensorflow as tf
 import numpy as np
 import cv2

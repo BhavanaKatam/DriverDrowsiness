@@ -35,10 +35,8 @@ DriverDrowsiness/
 │   ├── mediapipe_detector.py  # MediaPipe FaceMesh process wrapper
 │   └── webcam.py              # OpenCV camera stream initializer
 ├── models/
-│   ├── drowsiness_lstm_model.keras       # Trained sequential LSTM model
-│   └── mobilenet_feature_extractor.keras  # MobileNet feature extraction model
-│   ├── drowsiness_saved/                  # TensorFlow-compatible exported LSTM model
-│   └── mobilenet_saved/                   # TensorFlow-compatible exported CNN model
+│   ├── drowsiness_saved/       # TensorFlow-compatible exported LSTM model
+│   └── mobilenet_saved/        # TensorFlow-compatible exported CNN model
 ├── sounds/
 │   └── alarms.wav             # Pulse audio alarm file
 └── utils/
@@ -46,7 +44,6 @@ DriverDrowsiness/
     ├── capture.py             # Drowsy event screenshot saver
     ├── ear.py                 # Eye Aspect Ratio calculation formula
     ├── feature_extractor.py   # MobileNet feature preprocessing and extraction
-    ├── keras_patch.py         # Keras 3 to Keras 2 config compat patch
     ├── landmarks.py           # FaceMesh index definition lists
     ├── logger.py              # CSV session logs writer
     ├── mar.py                 # Mouth Aspect Ratio calculation formula
@@ -75,9 +72,9 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 2. Verify Model Compatibilities
+### 2. Verify the Models
 
-Run the diagnostics script to ensure Keras compatibility patches are working and models load cleanly:
+Run the diagnostics script to load both exported models and verify their inference output shapes:
 
 ```bash
 python test.py
